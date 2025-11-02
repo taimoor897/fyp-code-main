@@ -1,0 +1,124 @@
+/* ===== Base ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== App Container ===== */
+.App {
+  width: 95%;
+  max-width: 600px;
+  padding: 2rem;
+  text-align: center;
+  color: #1a202c;
+}
+
+/* ===== Header ===== */
+.header {
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ===== Card Forms ===== */
+.card {
+  background: #ffffffee;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* ===== Inputs ===== */
+input, textarea {
+  width: 90%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f7fafc;
+}
+
+input:focus, textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+  outline: none;
+  background-color: #fff;
+}
+
+/* ===== Buttons ===== */
+button {
+  display: inline-block;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== Reset Button ===== */
+.reset-btn {
+  background: #edf2f7;
+  color: #4a5568;
+  border: 1px solid #cbd5e0;
+  margin-top: 1rem;
+}
+
+.reset-btn:hover {
+  background: #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== Results ===== */
+.loading {
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #2d3748;
+}
+
+.result {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2d3748;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px);}
+  to { opacity: 1; transform: translateY(0);}
+}
